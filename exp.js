@@ -1,3 +1,4 @@
+console.log('miko ewas here')
 function change_algorithm(watch){
     let search = document.getElementsByClassName('ytSearchboxComponentInput yt-searchbox-input title');
     let searching = document.getElementsByClassName('ytSearchboxComponentSearchButton ytSearchboxComponentSearchButtonDark')
